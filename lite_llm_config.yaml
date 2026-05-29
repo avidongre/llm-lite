@@ -32,3 +32,13 @@ model_list:
       model: nvidia_nim/qwen/qwen3-coder-480b-a35b-instruct   # Exact model tag expected by the NIM gateway
       api_base: https://integrate.api.nvidia.com/v1
       api_key: os.environ/NVIDIA_NIM_API_KEY
+  - model_name: nvidia.glm-5.1
+    litellm_params:
+      model: nvidia_nim/z-ai/glm-5.1   # Exact model tag expected by the NIM gateway
+      api_base: https://integrate.api.nvidia.com/v1
+      api_key: os.environ/NVIDIA_NIM_API_KEY
+  - model_name: nvidia.deepseek-v4-pro
+    litellm_params:
+      model: nvidia_nim/deepseek-ai/deepseek-v4-pro   # Exact model tag expected by the NIM gateway
+      api_base: https://integrate.api.nvidia.com/v1
+      api_key: os.environ/NVIDIA_NIM_API_KEY
