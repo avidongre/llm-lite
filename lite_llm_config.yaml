@@ -1,0 +1,34 @@
+litellm_settings:
+  drop_params: true
+model_list:
+  - model_name: bedrock.gpt-oss-20b
+    litellm_params:
+      model: bedrock/openai.gpt-oss-20b-1:0
+      aws_region_name: us-east-1
+  - model_name: bedrock.gpt-oss-120b
+    litellm_params:
+      model: bedrock/openai.gpt-oss-120b-1:0
+      aws_region_name: us-east-1
+  - model_name: bedrock.minimax-m2.5
+    litellm_params:
+      model: bedrock/minimax.minimax-m2.5
+      aws_region_name: us-east-1
+  - model_name: bedrock.zai-glm-4.7
+    litellm_params:
+      model: bedrock/zai.glm-4.7
+      aws_region_name: us-east-1
+  - model_name: nvidia.kimi-k2.6
+    litellm_params:
+      model: nvidia_nim/moonshotai/kimi-k2.6
+      api_base: https://integrate.api.nvidia.com/v1
+      api_key: os.environ/NVIDIA_NIM_API_KEY
+  - model_name: nvidia.minimax-m2.7
+    litellm_params:
+      model: nvidia_nim/minimaxai/minimax-m2.7   # Exact model tag expected by the NIM gateway
+      api_base: https://integrate.api.nvidia.com/v1
+      api_key: os.environ/NVIDIA_NIM_API_KEY
+  - model_name: nvidia.qwen3-coder
+    litellm_params:
+      model: nvidia_nim/qwen/qwen3-coder-480b-a35b-instruct   # Exact model tag expected by the NIM gateway
+      api_base: https://integrate.api.nvidia.com/v1
+      api_key: os.environ/NVIDIA_NIM_API_KEY

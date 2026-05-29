@@ -1,0 +1,25 @@
+# Exclude Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Git metadata
+.git
+.gitignore
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Test files (if you don't need them in the image)
+tests/
